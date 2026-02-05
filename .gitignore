@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Data (never commit raw data)
+data/raw/
+data/processed/
+
+# Models
+models/*.pkl
+
+# Secrets
+.env
+.kaggle/
+
+# OS
+.DS_Store
+Thumbs.db
